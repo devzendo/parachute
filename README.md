@@ -101,7 +101,7 @@ Parachute is in active development. The first release appeared in June 2019; the
 - Development tools: MASM-like macro assembler
 - "Hello World" running end-to-end via the original NodeServer implementation
 
-**Release 0.0.2** - In progress
+**Release 0.0.2 - Winter Solstice 2026**
 - NodeServer's custom protocol replaced with an IServer-compatible implementation (iServer was Inmos' standard host server, providing boot/debug/IO facilities)
 - Allows validation using Mike Brüstle's Transputer Validation Suite. Conformance: 46 instructions pass, 8 fail 
 - "Hello World" now uses IServer protocol
