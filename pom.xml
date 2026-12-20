@@ -61,7 +61,7 @@
         <transputer.macro.assembler.version>0.0.3</transputer.macro.assembler.version>
         <transputer.eforth.version>1.2-SNAPSHOT</transputer.eforth.version>
         <transputer.k-r-c-compiler.version>1.0.1-SNAPSHOT</transputer.k-r-c-compiler.version>
-        <parachute.book.version>0.0.2-SNAPSHOT</parachute.book.version>
+        <parachute.book.version>0.0.2</parachute.book.version>
     </properties>
 
     <build>
@@ -218,18 +218,6 @@
                         </configuration>
                     </execution>
                 </executions>
-            </plugin>
-
-            <plugin>
-                <groupId>org.sonatype.plugins</groupId>
-                <artifactId>nexus-staging-maven-plugin</artifactId>
-                <version>1.6.8</version>
-                <extensions>true</extensions>
-                <configuration>
-                    <serverId>devzendo</serverId>
-                    <nexusUrl>http://nexus.build.devzendo.org:8081/nexus/</nexusUrl>
-                    <skipStaging>true</skipStaging>
-                </configuration>
             </plugin>
         </plugins>
     </build>
