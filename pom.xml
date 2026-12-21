@@ -57,7 +57,7 @@
     </distributionManagement>
 
     <properties>
-        <transputer.emulator.version>0.0.2-SNAPSHOT</transputer.emulator.version>
+        <transputer.emulator.version>0.0.2</transputer.emulator.version>
         <transputer.macro.assembler.version>0.0.3</transputer.macro.assembler.version>
         <transputer.eforth.version>1.2</transputer.eforth.version>
         <transputer.k-r-c-compiler.version>1.0.1</transputer.k-r-c-compiler.version>
