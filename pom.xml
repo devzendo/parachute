@@ -4,7 +4,7 @@
 
     <groupId>org.devzendo</groupId>
     <artifactId>parachute</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.3-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>Parachute Parallel Programming System</name>
     <description>This is an emulator of the 32-bit Inmos T414/T800/T801/T805 Transputer family, 
@@ -34,7 +34,7 @@
         <url>https://github.com/devzendo/parachute.git</url>
         <connection>scm:git:https://github.com/devzendo/parachute.git</connection>
         <developerConnection>scm:git:https://github.com/devzendo/parachute.git</developerConnection>
-      <tag>parachute-0.0.2</tag>
+      <tag>HEAD</tag>
   </scm>
     <developers>
         <developer>
